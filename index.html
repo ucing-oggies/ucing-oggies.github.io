@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ucing Oggies</title>
+<meta name="description" content="Ucing Oggies membuat Ucing, kucing kampung yang tinggal di layar HP Android kamu.">
+<meta name="theme-color" content="#f5e6c8">
+<link rel="icon" type="image/png" href="img/icon.png">
+<style>
+*{box-sizing:border-box}
+:root{--s:190px;--ink:#3f261c}
+body{margin:0;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;background:#f5e6c8;color:var(--ink);font:18px/1.55 ui-rounded,"SF Pro Rounded",Nunito,"Segoe UI",system-ui,sans-serif;overflow-x:hidden}
+main{flex:1;width:min(1080px,100%);margin:auto;padding:56px 28px 48px;display:grid;grid-template-columns:1.1fr 1fr;gap:32px 72px;align-items:end;align-content:center}
+h1{margin:0;font-size:clamp(60px,10.5vw,124px);line-height:1;font-weight:900;color:#c4583b;letter-spacing:-.03em}
+h2{margin:0 0 8px;font-size:28px;line-height:1.2}
+p{margin:0 0 12px;max-width:44ch}
+a{color:#1d5f53;font-weight:700;text-underline-offset:3px}
+a:focus-visible{outline:3px solid #1d5f53;outline-offset:3px;border-radius:3px}
+.scene{position:relative;overflow:hidden;height:330px;border-top:12px solid #3f8d7f;background:linear-gradient(#64afa0 100px,#8c5636 100px 118px,transparent 118px),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='72'%3E%3Cpath fill='%23f1dfb9' d='M0 0h120v72H0z'/%3E%3Cpath fill='%23e0a988' d='M60 6l48 30-48 30-48-30z'/%3E%3Cpath fill='%23f1dfb9' d='M60 20l26 16-26 16-26-16z'/%3E%3Cellipse cx='60' cy='36' rx='10' ry='7' fill='%239bbfad'/%3E%3Cpath fill='%239bbfad' d='M0 0h20L0 13zM120 0v13L100 0zM0 72V59l20 13zM120 72h-20l20-13z'/%3E%3C/svg%3E") 50% 118px}
+.cat{position:absolute;width:var(--s);height:var(--s);background-size:auto 100%;background-repeat:no-repeat}
+.sit{top:22px;animation:sit 2s steps(6) infinite}
+.oranye{left:22%;background-image:url(img/oranye.png)}
+.telon{right:16%;background-image:url(img/telon.png);animation-delay:-.9s}
+.lane{position:absolute;top:120px;left:0;width:100%;animation:cross 17s linear infinite}
+.abu{background-image:url(img/abu.png);animation:walk .73s steps(8) infinite}
+@keyframes sit{to{background-position-x:calc(var(--s)*-6)}}
+@keyframes walk{to{background-position-x:calc(var(--s)*-8)}}
+@keyframes cross{from{transform:translateX(calc(var(--s)*-1))}to{transform:translateX(100%)}}
+footer{background:var(--ink);color:#f5e6c8;padding:18px 28px;display:flex;flex-wrap:wrap;gap:4px 28px;justify-content:center}
+footer a{color:#ffd9a0;padding:6px 0}footer a:focus-visible{outline-color:#ffd9a0}
+@media(max-width:760px){:root{--s:150px}main{grid-template-columns:1fr;padding:40px 22px 36px}.scene{height:270px}.sit{top:36px}.oranye{left:4%}.telon{right:4%}}
+@media(prefers-reduced-motion:reduce){.cat,.lane{animation:none}.lane{transform:translateX(38%)}}
+</style>
+</head>
+<body>
+<main>
+<h1>Ucing<br>Oggies</h1>
+<div>
+<h2>Kami bikin Ucing, kucing buat layar HP kamu.</h2>
+<p>Ucing itu kucing kampung yang jalan-jalan di atas aplikasi Android yang lagi kamu buka. Kasih makan, mandiin, ajak main, dan elus kalau dia lewat.</p>
+<p>Aplikasinya lagi disiapkan untuk Google Play.</p>
+<p lang="en">Ucing Oggies makes Ucing, a virtual pet cat for Android. It is in development.</p>
+</div>
+</main>
+<div class="scene" role="img" aria-label="Tiga kucing kampung di lantai ubin: oranye, belang tiga, dan abu-abu loreng yang sedang jalan">
+<div class="cat sit oranye"></div><div class="cat sit telon"></div><div class="lane"><div class="cat abu"></div></div>
+</div>
+<footer><a href="privasi.html">Kebijakan privasi</a><a href="mailto:ucing.oggies@gmail.com">ucing.oggies@gmail.com</a></footer>
+</body>
+</html>
