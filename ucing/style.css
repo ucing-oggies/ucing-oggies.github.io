@@ -1,0 +1,55 @@
+:root{--mint:#BFE3D3;--teal:#1F5F56;--navy:#1d2a5c;--red:#c81e2c;--kunyit:#ffc93c;--paper:#fffdf6;--floor:22px;color-scheme:light}
+*{box-sizing:border-box}
+html{background:var(--teal);-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--mint);color:var(--navy);font:500 18px/1.5 ui-rounded,"SF Pro Rounded",Nunito,"Segoe UI",Roboto,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul,dl,dd{margin:0;padding:0}
+button{font:inherit;color:inherit;cursor:pointer;touch-action:manipulation}
+:focus-visible{outline:3px solid var(--navy);outline-offset:3px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.defs{position:absolute}
+.warung{min-height:100svh;display:flex;flex-direction:column;align-items:center;text-align:center;padding:0 20px 190px;gap:16px}
+/* A warung tenda banner, tied up by its corners */
+.spanduk{position:relative;width:min(800px,100%);margin:34px 0 14px;padding:30px clamp(14px,4vw,44px) 20px;background:var(--paper);border:solid var(--red);border-width:9px 0;box-shadow:0 10px 0 -2px rgb(31 95 86/.22)}
+.spanduk::before,.spanduk::after{content:"";position:absolute;top:-46px;width:3px;height:52px;background:var(--navy)}
+.spanduk::before{left:18px;rotate:-14deg}.spanduk::after{right:18px;rotate:14deg}
+h1{display:flex;flex-wrap:wrap;justify-content:center;gap:0 28px}
+.kata{flex:0 1 470px;min-width:min(270px,100%);height:auto;overflow:visible}
+.menu{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:20px}
+.menu button{display:flex;align-items:center;gap:8px;min-height:56px;padding:4px 16px 4px 8px;border:3px solid transparent;border-radius:14px;background:none;font-weight:800;font-size:19px}
+.menu button:nth-child(1){color:#b83a05}.menu button:nth-child(2){color:#46515f}.menu button:nth-child(3){color:#12693a}
+.menu img{width:46px;height:auto}
+.menu button:hover{background:#fff0c4}.menu button[aria-pressed=true]{border-color:currentColor;background:#fff0c4}
+.intro{max-width:26ch;font-size:clamp(23px,3.4vw,32px);line-height:1.25;font-weight:750;text-wrap:balance}
+.status{max-width:50ch;text-wrap:pretty}
+.tombol{min-height:48px;padding:8px 22px;border:3px solid var(--navy);border-radius:14px;background:var(--kunyit);color:var(--navy);font-weight:800;box-shadow:0 4px 0 var(--navy)}
+.tombol:hover{background:#ffd768}.tombol:active{translate:0 4px;box-shadow:none}
+/* Two-tone painted wall: the darker lower half */
+.tembok{background:var(--teal);color:#f3fbf6;border-top:10px solid #174a43;padding:72px 24px 170px}
+.tembok :focus-visible{outline-color:var(--kunyit)}
+.tembok section{max-width:1000px;margin:0 auto 84px}
+.tembok section>p{max-width:62ch;margin-bottom:14px}
+h2{font-size:clamp(28px,4.4vw,42px);line-height:1.15;font-weight:850;margin-bottom:24px;color:var(--kunyit);text-wrap:balance}
+.cara{list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:28px 32px;margin-bottom:32px}
+.cara h3{font-size:22px;font-weight:800;margin:6px 0 4px}
+.pose{display:block;width:150px;height:132px;margin-left:-20px;background-size:800% auto}
+.tombol-baris{display:flex;flex-wrap:wrap;gap:14px}
+.foto{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:28px 32px;margin:28px 0 48px}
+.foto img{display:block;width:100%;height:auto;border:5px solid #12312c;border-radius:26px;background:#12312c}
+.foto h3{font-size:22px;font-weight:800;margin:14px 0 4px}
+.dua{display:grid;grid-template-columns:1fr 1fr;gap:28px 56px}
+dt{font-weight:800;color:var(--kunyit)}dd{margin-bottom:18px}
+footer{max-width:1000px;margin:auto;font-size:16px;color:#cfe8dd}
+.ubin{position:fixed;inset:auto 0 0;height:calc(var(--floor) + env(safe-area-inset-bottom));z-index:3;pointer-events:none;border-top:3px solid var(--navy);background:repeating-linear-gradient(90deg,#8f2430 0 22px,#f0dcae 22px 44px)}
+#cat{position:fixed;left:0;top:0;z-index:5;touch-action:none;cursor:grab;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;will-change:transform;visibility:hidden}
+#skin{position:absolute;pointer-events:none;background-size:800% auto}
+#cat.held{cursor:grabbing}
+#bubble{position:fixed;left:0;top:0;z-index:6;pointer-events:none;visibility:hidden;padding:4px 14px 6px;border:3px solid #3a2418;border-radius:16px;background:#fff9ec;color:#3a2418;font-weight:800;white-space:nowrap}
+@media (max-width:760px){.dua{grid-template-columns:1fr}.warung{padding-bottom:150px}.spanduk{padding-top:22px}.menu{gap:4px;margin-top:12px}.menu button{padding:4px 12px 4px 6px;font-size:17px;min-height:50px}.menu img{width:38px}.menu{flex-wrap:nowrap}.menu button{flex-direction:column;gap:2px;flex:1;max-width:120px;padding:6px 8px 4px}}
+@media (max-width:560px){.foto{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:-24px;padding-inline:24px;gap:18px;scroll-padding-inline:24px}.foto li{flex:0 0 68%;scroll-snap-align:start}.cara{grid-template-columns:1fr;gap:20px}.cara li{display:grid;grid-template-columns:130px 1fr;column-gap:12px}.cara .pose{grid-row:span 2}.cara h3{align-self:end;margin-top:0}}
+/* Privacy page */
+.surat{background:var(--paper)}.surat main{max-width:720px;margin:auto;padding:28px 22px 72px}
+.surat a{color:#12594f;text-underline-offset:3px;display:inline-block;padding:10px 0}
+.surat h1{display:block;font-size:clamp(30px,6vw,42px);line-height:1.15;margin:24px 0 12px;text-wrap:balance}
+.surat h2{color:var(--navy);font-size:22px;margin:28px 0 6px}.surat p,.surat li{margin-bottom:10px;max-width:66ch}.surat ul{padding-left:22px}
+.surat article+article{margin-top:56px;border-top:3px solid var(--navy)}
+footer a{color:var(--kunyit);display:inline-block;padding:10px 0;text-underline-offset:3px}

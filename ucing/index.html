@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ucing: kucing di layar kamu</title>
+<meta name="description" content="Main sama kucing kampung yang keliling di layar. Aplikasi Android-nya masih dibikin, cobain dulu versi webnya.">
+<meta name="theme-color" content="#BFE3D3">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/svg+xml" href="cat/head-oyen.svg">
+<link rel="apple-touch-icon" href="cat/apple-touch-icon.png">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<svg width="0" height="0" class="defs" aria-hidden="true"><defs><linearGradient id="api" x1="0" y1="8" x2="0" y2="72" gradientUnits="userSpaceOnUse"><stop offset=".1" stop-color="#ffd21f"/><stop offset=".55" stop-color="#f7741c"/><stop offset="1" stop-color="#d81e2c"/></linearGradient><g id="huruf" fill="none" stroke-linecap="round" stroke-linejoin="round"><path transform="translate(80,19) rotate(2)" d="M9,8 V48 Q9,72 29,72 Q49,72 49,48 V8"/><path transform="translate(146,16) rotate(-2)" d="M48,22 Q43,8 29,8 Q9,8 9,40 Q9,72 29,72 Q43,72 48,58"/><path transform="translate(210,19) rotate(2)" d="M10,8 V72"/><path transform="translate(236,16) rotate(-1)" d="M9,72 V8 L48,72 V8"/><path transform="translate(302,19) rotate(3)" d="M48,22 Q43,8 29,8 Q9,8 9,40 Q9,72 29,72 Q49,72 49,44 H31"/></g></defs></svg>
+<main>
+<section class="warung">
+  <div class="spanduk">
+    <h1><span class="sr">Ucing</span><svg class="kata" viewBox="64 0 304 112" aria-hidden="true"><use href="#huruf" stroke="#1d2a5c" stroke-width="29" transform="translate(3,5)"/><use href="#huruf" stroke="#1d2a5c" stroke-width="25"/><use href="#huruf" stroke="#fff" stroke-width="20"/><use href="#huruf" stroke="url(#api)" stroke-width="14"/></svg></h1>
+    <div class="menu" role="group" aria-label="Pilih kucing"><button type="button" data-coat="oyen" aria-pressed="false"><img src="cat/head-oyen.svg" alt="" width="52" height="48"><span>Oyen</span></button><button type="button" data-coat="mujair" aria-pressed="false"><img src="cat/head-mujair.svg" alt="" width="52" height="48"><span>Mujair</span></button><button type="button" data-coat="telon" aria-pressed="false"><img src="cat/head-telon.svg" alt="" width="52" height="48"><span>Telon</span></button></div>
+  </div>
+  <p class="intro">Kucing kampung yang numpang di layar kamu. Jalan-jalan, tiduran, mainan sandal, minta makan.</p>
+  <p class="status">Aplikasi Android-nya masih dibikin dan belum bisa diunduh. Sambil nunggu, main dulu sama kucingnya di sini.</p>
+  <button type="button" class="tombol" id="calm">Suruh diam</button>
+</section>
+<div class="tembok">
+<section>
+  <h2>Cara mainnya</h2>
+  <ul class="cara">
+    <li><i class="pose" data-anim="walk" data-frame="2"></i><h3>Panggil</h3><p>Gerakin kursor atau sentuh layar. Kucingnya nyamperin, kadang lompat.</p></li>
+    <li><i class="pose" data-anim="purr" data-frame="2"></i><h3>Elus</h3><p>Ketuk kucingnya sekali. Kalau lagi tidur, siap-siap diomelin.</p></li>
+    <li><i class="pose" data-anim="held" data-frame="1"></i><h3>Gendong</h3><p>Seret kucingnya, terus lepas. Dilempar juga boleh, dia mendarat sendiri.</p></li>
+    <li><i class="pose" data-anim="run" data-frame="4"></i><h3>Hus!</h3><p>Ketuk dua kali. Dia minggir ke pinggir layar selama satu menit.</p></li>
+  </ul>
+  <p class="tombol-baris"><button type="button" class="tombol" id="pet">Elus kucing</button> <button type="button" class="tombol" id="shoo">Hus!</button></p>
+</section>
+<section>
+  <h2>Di HP Android, dia punya hidup sendiri</h2>
+  <p>Kucingnya keluar dari halaman ini dan tinggal di layar HP kamu, di atas aplikasi apa pun yang lagi dibuka. Balas chat, dia lewat. Nonton, dia tiduran di bawah.</p>
+  <ul class="foto">
+    <li><img src="shots/elus.webp" alt="Kucing belang tiga merem keenakan waktu dielus di kamarnya" width="480" height="1066" loading="lazy"><h3>Pelan-pelan percaya</h3><p>Lihat dia maunya apa, kasih itu, terus biarin. Percayanya naik paling banyak satu langkah sehari, dan nggak pernah turun.</p></li>
+    <li><img src="shots/mandi.webp" alt="Kucing belepotan lumpur cemberut di dalam bak mandi" width="480" height="1066" loading="lazy"><h3>Ada maunya sendiri</h3><p>Mandi, makan, main, belajar trik. Dia masuk bak sendiri, ngomelnya juga mulai sendiri.</p></li>
+    <li><img src="shots/warung.webp" alt="Bu Warung di balik meja, kucingnya nunggu di sebelah tikar yang lagi ditawar" width="480" height="1066" loading="lazy"><h3>Hidup di gang</h3><p>Ada warung buat nawar tikar, tetangga yang mampir, dan buku catatan soal kalian berdua.</p></li>
+  </ul>
+  <div class="dua">
+    <dl>
+      <dt>Bisa mirip kucingmu</dt><dd>Pilih Oyen, Mujair, atau Telon, atau ambil warna dari foto kucingmu. Fotonya nggak keluar dari HP.</dd>
+      <dt>Nggak ada hukuman</dt><dd>Kamu sibuk seminggu? Dia nggak mati, nggak ngambek selamanya, dan nggak nyepam notifikasi.</dd>
+      <dt>Lagi ganggu?</dt><dd>Geser, bilang “hus!”, atau suruh pulang dari notifikasi.</dd>
+    </dl>
+    <dl>
+      <dt>Bedanya sama versi web</dt><dd>Di sini dia ngejar jari kamu. Di HP dia jalan semaunya, karena Android nggak ngasih tahu posisi jari kamu di aplikasi lain.</dd>
+      <dt>Izin yang diminta</dt><dd>“Tampil di atas aplikasi lain”, supaya kucingnya kelihatan, dan notifikasi, supaya gampang disuruh pulang. Aplikasinya nggak minta akses internet.</dd>
+      <dt>Kapan rilis?</dt><dd>Belum ada tanggalnya. Nanti dikabarin di halaman ini.</dd>
+    </dl>
+  </div>
+</section>
+<section>
+  <h2>Simpan di layar utama</h2>
+  <p id="install-text">Halaman ini bisa dipasang seperti aplikasi dan tetap jalan tanpa internet. Buka menu browser, lalu pilih “Tambahkan ke layar utama” atau “Instal”.</p>
+  <p>Versi ini cuma hidup selama halamannya kebuka. Yang bisa nemenin di aplikasi lain nanti versi Android.</p>
+  <button type="button" class="tombol" id="install" hidden>Pasang</button>
+</section>
+<footer>Ucing. Halaman ini nggak ngumpulin data. Pilihan kucing kamu cuma disimpan di browser ini. <a href="privasi/">Kebijakan privasi</a></footer>
+</div>
+</main>
+<div class="ubin" id="floor" aria-hidden="true"></div>
+<div id="cat" aria-hidden="true"><div id="skin"></div></div>
+<div id="bubble" aria-hidden="true"></div>
+<p class="sr" id="live" role="status"></p>
+</body>
+</html>
